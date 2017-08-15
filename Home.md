@@ -1,6 +1,6 @@
 Welcome to the posh-cef wiki!
 
-Visit the module page in the Powershell Gallery at: https://www.powershellgallery.com/packages/posh-cef/0.9.0 
+For installation instructions, visit the module page in the Powershell Gallery at: https://www.powershellgallery.com/packages/posh-cef/0.9.0 
 
 
 This module will help generate CEF (Common Event Format) messages that comply with the CEF specification: 
