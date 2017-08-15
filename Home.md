@@ -5,6 +5,7 @@ For installation instructions, visit the module page in the Powershell Gallery a
 
 This module will help generate CEF (Common Event Format) messages that comply with the CEF specification: 
 https://community.saas.hpe.com/dcvta86296/attachments/dcvta86296/connector-documentation/1116/1/CommonEventFormatv23.pdf 
+https://www.bing.com/search?q=commoneventformatv23.pdf
 
 
 Each CEF header field and extension field is enabled as a parameter for New-CEFMessage. The New-CEFMessage parameter names exactly match the "CEF Key Name" in the CEF spec document and if the key name has a "Full Name" in the spec document, that is also available as an alias for the parameter. The parameter validations built in to the New-CEFMessage cmdlet for each parameter will ensure that the field adheres to the spec, such as ensuring the strings are not longer than the "Length" specified in the spec document. So, if you want to generate a CEF message with the extension 'act' specified, you could achieve this in either of two ways, by specifying the -act parameter, or by specifying the -deviceAction alias (for the -act parameter):
