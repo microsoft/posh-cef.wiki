@@ -4,7 +4,6 @@ For installation instructions, visit the module page in the Powershell Gallery a
 
 
 This module will help generate CEF (Common Event Format) messages that comply with the CEF specification: 
-https://community.saas.hpe.com/dcvta86296/attachments/dcvta86296/connector-documentation/1116/1/CommonEventFormatv23.pdf 
 https://www.bing.com/search?q=commoneventformatv23.pdf
 
 
